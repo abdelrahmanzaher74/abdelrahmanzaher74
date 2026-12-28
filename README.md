@@ -1,37 +1,57 @@
-# Abdelrahman Zaher
+<p align="center">
+  <img src="assets/hero.svg" width="100%" alt="Abdelrahman Zaher, mobile app developer and network engineer.">
+</p>
 
-**Mobile developer: Flutter and native Android (Kotlin)**
+<p align="center">
+  <a href="https://abdelrahmanzaher74.github.io/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/abdelrahmanzaher1"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="mailto:abdelrahmanzaher143@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>
+</p>
 
-I'm a final-year Computer Engineering student at Modern Academy for Engineering and a freelance software developer. I mostly build mobile apps, and I've also worked with Java web applications and SQL Server.
+I'm a mobile app developer and a final-year Computer Engineering student at Modern Academy for Engineering. I build apps with Flutter and native Android, and I work on networking too: I'm studying for the CCNA, with an interest in data center administration.
 
-[Portfolio](https://abdelrahmanzaher74.github.io/) · [LinkedIn](https://www.linkedin.com/in/abdelrahmanzaher1) · [Email](mailto:abdelrahmanzaher143@gmail.com)
+## Graduation project
 
-## Projects
+<p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/NAJDA-Graduation-Project"><img src="assets/najda.svg" width="100%" alt="NAJDA, graduation project. An emergency dispatch platform: the citizen reports, the dispatcher assigns, the crew responds and the hospital receives."></a>
+</p>
 
-### NAJDA: emergency dispatch platform
+<p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/NAJDA-Graduation-Project"><img src="assets/btn-najda-code.svg" height="44" alt="View the project"></a>
+  <a href="https://www.najda.tech"><img src="assets/btn-najda-site.svg" height="44" alt="Visit najda.tech"></a>
+</p>
 
-Team graduation project that connects citizens, dispatchers, responders and hospitals around one shared incident timeline. It is an academic project, not a real emergency service.
+- **Live tracking:** crews appear on a map with real driving routes, and every screen updates as the incident changes
+- **AI suggests, people decide:** the system recommends a priority and flags duplicate reports, and the dispatcher makes the call
+- **Works offline:** the mobile app saves a report and sends it when the connection returns
+- **Private by design:** chats, incident descriptions and clinical notes are encrypted, and photos and videos stay in private storage
+- **Arabic and English** on the web and mobile
 
-- [Mobile app demo](https://github.com/abdelrahmanzaher74/NAJDA-Mobile-App-demo): my Flutter app, using Riverpod, GoRouter, Dio and live maps
-- [Full platform](https://github.com/abdelrahmanzaher74/NAJDA-Graduation-Project) · [Website](https://www.najda.tech)
+Built by a team with Flutter, Next.js, Spring Boot, PostgreSQL and Firebase. It is an academic project, not a real emergency service.
 
-### More work
+## Other projects
 
-| Project | What it does | Built with |
-|---|---|---|
-| [M&A Shop](https://github.com/abdelrahmanzaher74/MA-Shop-Ecommerce-NATIVE-App) | Native Android store for footwear and sportswear, with sign-in, checkout and order history | Kotlin, MVVM, Firebase |
-| [Medical Center System](https://github.com/abdelrahmanzaher74/MedicalCenterSystem) | Web system for managing doctors, patients and appointments (team project) | Java, JSP/Servlets, SQL Server |
-| [Emergency Assistance](https://github.com/abdelrahmanzaher74/emergency_assistance) | One-tap calls to Egypt's emergency services, plus illustrated first aid articles (team project) | Flutter, Dart |
+<p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/MA-Shop-Ecommerce-NATIVE-App"><img src="assets/card-shop.svg" width="410" alt="M&A Shop: shoes and sportswear, from search to checkout. Kotlin, MVVM, Firebase."></a>
+  <a href="https://github.com/ModasserAshrafSabry/Movie-App"><img src="assets/card-movie.svg" width="410" alt="Movie app: discover movies and keep a watchlist, built with my DEPI team. Kotlin, Jetpack Compose."></a>
+  <a href="https://github.com/abdelrahmanzaher74/emergency_assistance"><img src="assets/card-emergency.svg" width="410" alt="Emergency Assistance: Egypt's emergency numbers and first aid steps. Flutter, Dart."></a>
+  <a href="https://github.com/abdelrahmanzaher74/MedicalCenterSystem"><img src="assets/card-medical.svg" width="410" alt="Medical Center: patients, doctors and appointments in one web system. Java, Hibernate, SQL Server."></a>
+</p>
 
-## Tech
+## What I'm learning
 
-- **Mobile:** Flutter, Dart, Kotlin, Jetpack Compose, XML
-- **Architecture and data:** MVVM, REST APIs, Firebase, Firestore, SQL Server
-- **Web:** Java (JSP/Servlets), HTML, CSS, JavaScript
-- **Tools:** Git, Android Studio, Maven
+<img src="assets/network.svg" width="100%" alt="Exploring networks and data centers. CCNA in progress with Cisco Networking Academy.">
+
+## Tools
+
+<img src="assets/tech.svg" width="100%" alt="Flutter, Dart, Kotlin, Jetpack Compose, MVVM, Firebase, Room, Retrofit, REST APIs, Git, Android Studio">
+
+I also know the basics of Java web development, SQL Server, PostgreSQL, Python, Docker and Embedded C.
 
 ## Experience
 
-- **Freelance Software Developer**, December 2025 to present
+- **Freelance Mobile App Developer**, December 2025 to present
 - **Summer Intern, CIB**, July 2026
 - **Android Developer Intern, Digital Egypt Pioneers Initiative (DEPI)**, June to December 2025
+- **Embedded Systems Intern, Modern Academy for Engineering**, June to July 2024
+- **Project Manager and Team Leader, Enactus Modern Academy**: led the team that won first place in a national youth entrepreneurship competition
