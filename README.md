@@ -18,6 +18,7 @@ I'm a mobile app developer and a final-year Computer Engineering student at Mode
 
 <p align="center">
   <a href="https://github.com/abdelrahmanzaher74/NAJDA-Graduation-Project"><img src="img/btn-najda-code.svg" height="44" alt="View the project"></a>
+  <a href="https://www.linkedin.com/posts/abdelrahmanzaher1_najda-graduationproject-emergencyresponse-activity-7542616813440790529-bdlP"><img src="img/btn-najda-video.svg" height="44" alt="Watch the video"></a>
   <a href="https://www.najda.tech"><img src="img/btn-najda-site.svg" height="44" alt="Visit najda.tech"></a>
 </p>
 
