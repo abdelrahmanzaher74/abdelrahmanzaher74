@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="assets/hero.svg" width="100%" alt="Abdelrahman Zaher, mobile app developer and network engineer.">
+  <img src="img/hero.svg" width="100%" alt="Abdelrahman Zaher, mobile app developer and network engineer.">
 </p>
 
 <p align="center">
-  <a href="https://abdelrahmanzaher74.github.io/"><img src="assets/btn-portfolio.svg" height="44" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/abdelrahmanzaher1"><img src="assets/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
-  <a href="mailto:abdelrahmanzaher143@gmail.com"><img src="assets/btn-email.svg" height="44" alt="Email me"></a>
+  <a href="https://abdelrahmanzaher74.github.io/"><img src="img/btn-portfolio.svg" height="44" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/abdelrahmanzaher1"><img src="img/btn-linkedin.svg" height="44" alt="LinkedIn"></a>
+  <a href="mailto:abdelrahmanzaher143@gmail.com"><img src="img/btn-email.svg" height="44" alt="Email me"></a>
 </p>
 
 I'm a mobile app developer and a final-year Computer Engineering student at Modern Academy for Engineering. I build apps with Flutter and native Android, and I work on networking too: I'm studying for the CCNA, with an interest in data center administration.
@@ -13,12 +13,12 @@ I'm a mobile app developer and a final-year Computer Engineering student at Mode
 ## Graduation project
 
 <p align="center">
-  <a href="https://github.com/abdelrahmanzaher74/NAJDA-Graduation-Project"><img src="assets/najda.svg" width="100%" alt="NAJDA, graduation project. An emergency dispatch platform: the citizen reports, the dispatcher assigns, the crew responds and the hospital receives."></a>
+  <a href="https://github.com/abdelrahmanzaher74/NAJDA-Graduation-Project"><img src="img/najda.svg" width="100%" alt="NAJDA, graduation project. An emergency dispatch platform: the citizen reports, the dispatcher assigns, the crew responds and the hospital receives."></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/abdelrahmanzaher74/NAJDA-Graduation-Project"><img src="assets/btn-najda-code.svg" height="44" alt="View the project"></a>
-  <a href="https://www.najda.tech"><img src="assets/btn-najda-site.svg" height="44" alt="Visit najda.tech"></a>
+  <a href="https://github.com/abdelrahmanzaher74/NAJDA-Graduation-Project"><img src="img/btn-najda-code.svg" height="44" alt="View the project"></a>
+  <a href="https://www.najda.tech"><img src="img/btn-najda-site.svg" height="44" alt="Visit najda.tech"></a>
 </p>
 
 - **Live tracking:** crews appear on a map with real driving routes, and every screen updates as the incident changes
@@ -32,19 +32,19 @@ Built by a team with Flutter, Next.js, Spring Boot, PostgreSQL and Firebase. It 
 ## Other projects
 
 <p align="center">
-  <a href="https://github.com/abdelrahmanzaher74/MA-Shop-Ecommerce-NATIVE-App"><img src="assets/card-shop.svg" width="410" alt="M&A Shop: shoes and sportswear, from search to checkout. Kotlin, MVVM, Firebase."></a>
-  <a href="https://github.com/ModasserAshrafSabry/Movie-App"><img src="assets/card-movie.svg" width="410" alt="Movie app: discover movies and keep a watchlist, built with my DEPI team. Kotlin, Jetpack Compose."></a>
-  <a href="https://github.com/abdelrahmanzaher74/emergency_assistance"><img src="assets/card-emergency.svg" width="410" alt="Emergency Assistance: Egypt's emergency numbers and first aid steps. Flutter, Dart."></a>
-  <a href="https://github.com/abdelrahmanzaher74/MedicalCenterSystem"><img src="assets/card-medical.svg" width="410" alt="Medical Center: patients, doctors and appointments in one web system. Java, Hibernate, SQL Server."></a>
+  <a href="https://github.com/abdelrahmanzaher74/MA-Shop-Ecommerce-NATIVE-App"><img src="img/card-shop.svg" width="410" alt="M&A Shop: shoes and sportswear, from search to checkout. Kotlin, MVVM, Firebase."></a>
+  <a href="https://github.com/ModasserAshrafSabry/Movie-App"><img src="img/card-movie.svg" width="410" alt="Movie app: discover movies and keep a watchlist, built with my DEPI team. Kotlin, Jetpack Compose."></a>
+  <a href="https://github.com/abdelrahmanzaher74/emergency_assistance"><img src="img/card-emergency.svg" width="410" alt="Emergency Assistance: Egypt's emergency numbers and first aid steps. Flutter, Dart."></a>
+  <a href="https://github.com/abdelrahmanzaher74/MedicalCenterSystem"><img src="img/card-medical.svg" width="410" alt="Medical Center: patients, doctors and appointments in one web system. Java, Hibernate, SQL Server."></a>
 </p>
 
 ## What I'm learning
 
-<img src="assets/network.svg" width="100%" alt="Exploring networks and data centers. CCNA in progress with Cisco Networking Academy.">
+<img src="img/network.svg" width="100%" alt="Exploring networks and data centers. CCNA in progress with Cisco Networking Academy.">
 
 ## Tools
 
-<img src="assets/tech.svg" width="100%" alt="Flutter, Dart, Kotlin, Jetpack Compose, MVVM, Firebase, Room, Retrofit, REST APIs, Git, Android Studio">
+<img src="img/tech.svg" width="100%" alt="Flutter, Dart, Kotlin, Jetpack Compose, MVVM, Firebase, Room, Retrofit, REST APIs, Git, Android Studio">
 
 I also know the basics of Java web development, SQL Server, PostgreSQL, Python, Docker and Embedded C.
 
