@@ -33,6 +33,10 @@ Built by a team with Flutter, Next.js, Spring Boot, PostgreSQL and Firebase. It 
 ## Other projects
 
 <p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/beitna-families"><img src="img/card-beitna.svg" width="100%" alt="Beitna: an Arabic family app that brings the household back together. Flutter, Dart, Python, SQLite."></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/abdelrahmanzaher74/MA-Shop-Ecommerce-NATIVE-App"><img src="img/card-shop.svg" width="410" alt="M&A Shop: shoes and sportswear, from search to checkout. Kotlin, MVVM, Firebase."></a>
   <a href="https://github.com/ModasserAshrafSabry/Movie-App"><img src="img/card-movie.svg" width="410" alt="Movie app: discover movies and keep a watchlist, built with my DEPI team. Kotlin, Jetpack Compose."></a>
   <a href="https://github.com/abdelrahmanzaher74/emergency_assistance"><img src="img/card-emergency.svg" width="410" alt="Emergency Assistance: Egypt's emergency numbers and first aid steps. Flutter, Dart."></a>
