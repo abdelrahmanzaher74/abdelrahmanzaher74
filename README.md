@@ -39,9 +39,18 @@ Built by a team with Flutter, Next.js, Spring Boot, PostgreSQL and Firebase. It 
   <a href="https://github.com/abdelrahmanzaher74/MedicalCenterSystem"><img src="img/card-medical.svg" width="410" alt="Medical Center: patients, doctors and appointments in one web system. Java, Hibernate, SQL Server."></a>
 </p>
 
-## What I'm learning
+## Networking
 
 <img src="img/network.svg" width="100%" alt="Exploring networks and data centers. CCNA in progress with Cisco Networking Academy.">
+
+Three labs that run in GNS3 on real Cisco IOS, each with its configs and test results, and a Python tool that checks router configs.
+
+<p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/office-network-lab"><img src="img/card-office.svg" width="410" alt="Office Network Lab: staff, guests and servers share one switch, but not one network. VLANs, DHCP, NAT, ACLs."></a>
+  <a href="https://github.com/abdelrahmanzaher74/branch-ospf-lab"><img src="img/card-ospf.svg" width="410" alt="Branch OSPF Lab: three sites. If a link fails, traffic moves to the backup by itself. OSPF, GNS3, Cisco IOS."></a>
+  <a href="https://github.com/abdelrahmanzaher74/site-to-site-vpn-lab"><img src="img/card-vpn.svg" width="410" alt="Site-to-Site VPN Lab: two offices joined by an encrypted tunnel, with captures that show it. IPsec, IKEv1, Wireshark."></a>
+  <a href="https://github.com/abdelrahmanzaher74/router-config-audit"><img src="img/card-audit.svg" width="410" alt="Router Config Audit: backs up Cisco routers and finds security mistakes in the config. Python, SSH, netmiko."></a>
+</p>
 
 ## Tools
 
