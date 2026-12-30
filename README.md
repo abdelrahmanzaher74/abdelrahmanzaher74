@@ -42,6 +42,15 @@ Built by a team with Flutter, Next.js, Spring Boot, PostgreSQL and Firebase. It 
 </p>
 
 <p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/showrun"><img src="img/card-showrun.svg" width="100%" alt="ShowRun: reads Cisco routers from your phone and shows their ports, what changed in the config, and weak settings. Kotlin, Jetpack Compose, SSH."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/showrun"><img src="img/btn-najda-code.svg" height="44" alt="View the ShowRun project"></a>
+  <a href="https://abdelrahmanzaher74.github.io/showrun/"><img src="img/btn-najda-video.svg" height="44" alt="Watch the ShowRun video"></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/abdelrahmanzaher74/MA-Shop-Ecommerce-NATIVE-App"><img src="img/card-shop.svg" width="410" alt="M&A Shop: shoes and sportswear, from search to checkout. Kotlin, MVVM, Firebase."></a>
   <a href="https://github.com/ModasserAshrafSabry/Movie-App"><img src="img/card-movie.svg" width="410" alt="Movie app: discover movies and keep a watchlist, built with my DEPI team. Kotlin, Jetpack Compose."></a>
   <a href="https://github.com/abdelrahmanzaher74/emergency_assistance"><img src="img/card-emergency.svg" width="410" alt="Emergency Assistance: Egypt's emergency numbers and first aid steps. Flutter, Dart."></a>
