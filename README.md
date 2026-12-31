@@ -51,9 +51,10 @@ Built by a team with Flutter, Next.js, Spring Boot, PostgreSQL and Firebase. It 
 </p>
 
 <p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/karbona"><img src="img/card-karbona.svg" width="410" alt="Karbona: the whole maintenance visit, from checklist to signed PDF, works offline. Kotlin, Jetpack Compose, Room."></a>
+  <a href="https://github.com/abdelrahmanzaher74/laffa"><img src="img/card-laffa.svg" width="410" alt="Laffa: orders, cash and stock for sales reps with a van, all without internet. Flutter, Dart, Drift."></a>
   <a href="https://github.com/abdelrahmanzaher74/MA-Shop-Ecommerce-NATIVE-App"><img src="img/card-shop.svg" width="410" alt="M&A Shop: shoes and sportswear, from search to checkout. Kotlin, MVVM, Firebase."></a>
   <a href="https://github.com/ModasserAshrafSabry/Movie-App"><img src="img/card-movie.svg" width="410" alt="Movie app: discover movies and keep a watchlist, built with my DEPI team. Kotlin, Jetpack Compose."></a>
-  <a href="https://github.com/abdelrahmanzaher74/emergency_assistance"><img src="img/card-emergency.svg" width="410" alt="Emergency Assistance: Egypt's emergency numbers and first aid steps. Flutter, Dart."></a>
   <a href="https://github.com/abdelrahmanzaher74/MedicalCenterSystem"><img src="img/card-medical.svg" width="410" alt="Medical Center: patients, doctors and appointments in one web system. Java, Hibernate, SQL Server."></a>
 </p>
 
