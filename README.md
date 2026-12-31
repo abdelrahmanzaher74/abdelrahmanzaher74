@@ -42,6 +42,20 @@ Built by a team with Flutter, Next.js, Spring Boot, PostgreSQL and Firebase. It 
 </p>
 
 <p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/MedicalCenterSystem"><img src="img/card-medical.svg" width="100%" alt="Medical Center: one website and one Android app where patients book visits and doctors see their day. Java, PostgreSQL, Kotlin, Jetpack Compose."></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/MedicalCenterSystem"><img src="img/btn-najda-code.svg" height="44" alt="View the Medical Center project"></a>
+  <a href="https://medical-center-demo.up.railway.app"><img src="img/btn-medical-site.svg" height="44" alt="Open the Medical Center website"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/abdelrahmanzaher74/MA-Shop-Ecommerce-NATIVE-App"><img src="img/card-shop.svg" width="410" alt="M&A Shop: shoes and sportswear, from search to checkout. Kotlin, MVVM, Firebase."></a>
+  <a href="https://github.com/ModasserAshrafSabry/Movie-App"><img src="img/card-movie.svg" width="410" alt="Movie app: discover movies and keep a watchlist, built with my DEPI team. Kotlin, Jetpack Compose."></a>
+</p>
+
+<p align="center">
   <a href="https://github.com/abdelrahmanzaher74/showrun"><img src="img/card-showrun.svg" width="100%" alt="ShowRun: reads Cisco routers from your phone and shows their ports, what changed in the config, and weak settings. Kotlin, Jetpack Compose, SSH."></a>
 </p>
 
@@ -53,9 +67,6 @@ Built by a team with Flutter, Next.js, Spring Boot, PostgreSQL and Firebase. It 
 <p align="center">
   <a href="https://github.com/abdelrahmanzaher74/karbona"><img src="img/card-karbona.svg" width="410" alt="Karbona: the whole maintenance visit, from checklist to signed PDF, works offline. Kotlin, Jetpack Compose, Room."></a>
   <a href="https://github.com/abdelrahmanzaher74/laffa"><img src="img/card-laffa.svg" width="410" alt="Laffa: orders, cash and stock for sales reps with a van, all without internet. Flutter, Dart, Drift."></a>
-  <a href="https://github.com/abdelrahmanzaher74/MA-Shop-Ecommerce-NATIVE-App"><img src="img/card-shop.svg" width="410" alt="M&A Shop: shoes and sportswear, from search to checkout. Kotlin, MVVM, Firebase."></a>
-  <a href="https://github.com/ModasserAshrafSabry/Movie-App"><img src="img/card-movie.svg" width="410" alt="Movie app: discover movies and keep a watchlist, built with my DEPI team. Kotlin, Jetpack Compose."></a>
-  <a href="https://github.com/abdelrahmanzaher74/MedicalCenterSystem"><img src="img/card-medical.svg" width="410" alt="Medical Center: patients, doctors and appointments in one web system. Java, Hibernate, SQL Server."></a>
 </p>
 
 ## Networking
